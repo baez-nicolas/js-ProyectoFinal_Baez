@@ -1,4 +1,4 @@
-# ProyectoFinal+Baez — Biblioteca Duarte Quirós
+# ProyectoFinal — Biblioteca Duarte Quirós
 
 **Nicolás Báez** | Curso JavaScript - CoderHouse
 
